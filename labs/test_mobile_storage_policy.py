@@ -1,6 +1,7 @@
 """Synthetic Android storage review decisions; does not inspect a device."""
 import unittest
 
+
 def storage_allowed(sensitivity, location, encryption_reviewed):
     if sensitivity not in {"public", "private", "secret"}:
         return False
