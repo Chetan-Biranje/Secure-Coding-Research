@@ -32,3 +32,11 @@ Retrospective research summary prepared with AI assistance. The original impleme
 - [CI workflow](.github/workflows/lab-tests.yml)
 
 Run from a local clone with Python 3: `python -m unittest discover -s labs -p "test_*.py" -v`. Test execution has not yet been independently verified. This is a new AI-assisted example, not recovered historical code.
+
+## JWT educational example
+
+- [Validator](examples/jwt_validator.py)
+- [Tests](tests/test_jwt_validator.py)
+- [Setup](docs/jwt-lab-setup.md)
+
+Run the documented tests in an isolated environment. Production integration is not established.
