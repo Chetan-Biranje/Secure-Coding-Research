@@ -40,3 +40,7 @@ Run from a local clone with Python 3: `python -m unittest discover -s labs -p "t
 - [Setup](docs/jwt-lab-setup.md)
 
 Run the documented tests in an isolated environment. Production integration is not established.
+
+## First contribution
+
+Read the [contribution guide](CONTRIBUTING.md) and start with [this documentation issue](https://github.com/Chetan-Biranje/Secure-Coding-Research/issues/3). See [LICENSE](LICENSE) for Apache 2.0 and [NOTICE](NOTICE) for attribution.
