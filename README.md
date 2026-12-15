@@ -41,6 +41,14 @@ Run from a local clone with Python 3: `python -m unittest discover -s labs -p "t
 
 Run the documented tests in an isolated environment. Production integration is not established.
 
+## Source and example checklist
+
+Use this checklist alongside [Reproducibility](#reproducibility).
+
+- [ ] Open each source link and check that the cited passage supports the claim for the stated version. Record the title and date checked.
+- [ ] Label invented inputs and expected outputs as synthetic. For example, `example.org` in a sample report is a placeholder. Remove private identifiers and credentials.
+- [ ] Mark a result as confirmed only when a reviewer can reproduce it from the recorded steps, environment and observed output. Otherwise label it unverified.
+
 ## First contribution
 
 Read the [contribution guide](CONTRIBUTING.md) and start with [this documentation issue](https://github.com/Chetan-Biranje/Secure-Coding-Research/issues/3). See [LICENSE](LICENSE) for Apache 2.0 and [NOTICE](NOTICE) for attribution.
